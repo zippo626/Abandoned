@@ -199,4 +199,4 @@ This repository serves as the official landing page for Abandoned. The software 
 **Get the most recent version of Abandoned today!**
 
 ---
-**Last updated:** 2026-12-20 16:49:35 UTC
+**Last updated:** 2026-12-20 20:27:25 UTC
